@@ -19,7 +19,7 @@ git clone [https://github.com/hasannkostek/ogrenci-not-analiz-sistemi.git](https
 cd ogrenci-not-analiz-sistemi
 pip install pandas matplotlib
 python proje.py
-```
+
 Proje Yapısı:
 ogrenci-not-analiz-sistemi/
 ├── ogrenci_notlari.csv
